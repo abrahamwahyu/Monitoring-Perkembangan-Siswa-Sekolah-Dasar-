@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">PantauSis</string>
+
+    <string-array name="roles">
+        <item>admin</item>
+        <item>guru</item>
+        <item>orangtua</item>
+    </string-array>
+
+    <string-array name="roles_array">
+        <item>admin</item>
+        <item>guru</item>
+        <item>orangtua</item>
+    </string-array>
+
+    <string-array name="kelas">
+        <item>Kelas-1</item>
+        <item>Kelas-2</item>
+        <item>Kelas-3</item>
+        <item>Kelas-4</item>
+        <item>Kelas-5</item>
+        <item>Kelas-6</item>
+    </string-array>
+
+    <string-array name="empty_spinner">
+        <item>Pilih orang tua...</item>
+    </string-array>
+
+    <string-array name="time_range_options">
+        <item>Mingguan</item>
+        <item>Bulanan</item>
+        <item>Tahunan</item>
+    </string-array>
+
+</resources>

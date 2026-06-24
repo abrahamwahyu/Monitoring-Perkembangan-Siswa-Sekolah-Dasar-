@@ -1,0 +1,32 @@
+{
+  "project_info": {
+    "project_number": "752740252602",
+    "firebase_url": "https://skripsi-478f8-default-rtdb.firebaseio.com",
+    "project_id": "skripsi-478f8",
+    "storage_bucket": "skripsi-478f8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:752740252602:android:ee499f0f8cdeddcd757b83",
+        "android_client_info": {
+          "package_name": "com.example.skripsi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7zhN-xsg5RFeYGcHITywuiAlsuqf8AOI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
+
+

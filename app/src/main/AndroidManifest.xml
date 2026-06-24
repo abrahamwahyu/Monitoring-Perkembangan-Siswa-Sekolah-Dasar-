@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Izin yang dibutuhkan -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:largeHeap="true"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Skripsi">
+
+        <!-- Activity untuk halaman utama (Beranda) -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Activity untuk login -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+        </activity>
+
+        <!-- Dashboard untuk Admin -->
+        <activity
+            android:name=".AdminDashboard"
+            android:exported="false" />
+
+        <!-- Dashboard untuk Guru -->
+        <activity
+            android:name=".GuruDashboard"
+            android:exported="false" />
+
+        <!-- Dashboard untuk Orangtua -->
+        <activity
+            android:name=".OrangtuaDashboard"
+            android:exported="false" />
+
+        <!-- Lainnya Activity terkait dengan Laporan, Input, View Admin -->
+
+        <activity
+            android:name=".RiwayatLaporanActivity"
+            android:exported="false" />
+        <activity
+            android:name=".InputLaporanActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DaftarSiswaActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EditAdminActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ViewAdminActivity"
+            android:exported="false" />
+        <activity
+            android:name=".InputAdminActivity"
+            android:exported="false" />
+    </application>
+</manifest>
